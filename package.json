@@ -12,6 +12,6 @@
     "laravel-vite-plugin": "^1.3.0",
     "lodash": "^4.18.1",
     "sass": "^1.80.0",
-    "vite": "^6.4.5"
+    "vite": "^6.4.6"
   }
 }
